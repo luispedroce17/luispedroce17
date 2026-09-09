@@ -1,90 +1,86 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f1147,100:0d1117&height=200&section=header&text=LUIS&fontSize=70&fontColor=00F5D4&animation=fadeIn&fontAlignY=38&desc=Full%20Stack%20in%20progress%20%7C%20Linux%20%2F%20Design%20%2F%20Code&descAlignY=58&descAlign=50&descSize=18" />
-
-<br/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a0033,50:4b0082,100:8a2be2&height=220&section=header&text=Luis%20Pedro&fontSize=55&fontColor=e6ccff&animation=fadeIn&fontAlignY=38&desc=影狼%20%7C%20Cyanide%20Dxrk%20%7C%20pozole_upk&descAlignY=58&descSize=18" width="100%"/>
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=24&duration=3000&pause=800&color=00F5D4&center=true&vCenter=true&multiline=true&repeat=true&width=600&height=60&lines=root%40luis%3A~%24+whoami;Ando+iniciando%2C+pero+se+que+lo+lograre." />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&duration=3000&pause=800&color=A970FF&center=true&vCenter=true&width=600&lines=Estudiante+de+Ingenier%C3%ADa+en+Sistemas;Entusiasta+de+Ciberseguridad+%26+Privacidad;Docente+de+Computaci%C3%B3n+en+Adipaz;Explorando+Linux%2C+Python+y+Homelabs" alt="Typing SVG" />
 </a>
 
+<br>
+
+[![Telegram](https://img.shields.io/badge/Telegram-1a0033?style=for-the-badge&logo=telegram&logoColor=A970FF)](https://t.me/LuisPedro16)
+[![Instagram](https://img.shields.io/badge/Instagram-1a0033?style=for-the-badge&logo=instagram&logoColor=A970FF)](https://www.instagram.com/pozole_upk)
+[![X](https://img.shields.io/badge/X-1a0033?style=for-the-badge&logo=x&logoColor=A970FF)](https://x.com/Luis_Pedro0)
+
 </div>
 
-<br/>
+<br>
 
-<table align="center">
-<tr>
-<td valign="top" width="50%">
-
-### `~/sobre-mi`
+## 🔮 Sobre mí
 
 ```yaml
-nombre: Luis
-rol: Aprendiz de Full Stack
-sistema_operativo: Linux (multi-distro)
-enfoque: Codigo, diseno y redes
-filosofia: "Consistencia > Perfeccion"
-estado: En construccion permanente
+alias:      "影狼 (Kageookami) · Cyanide Dxrk · pozole_upk"
+ubicacion:  "Guatemala"
+enfoque:    ["Ciberseguridad", "Privacidad digital", "Linux", "Desarrollo"]
+actual:     "Creando material didáctico en Academia de Computación Adipaz"
 ```
 
-</td>
-<td valign="top" width="50%">
+- 🛡️ Interesado en **ciberseguridad ofensiva/defensiva**, hardening de sistemas y herramientas de privacidad.
+- 🐧 Trabajo diario en **Linux (Kali)**, con builds persistentes en USB y hardening de Windows.
+- 🏠 Explorando homelab: **Proxmox, Nextcloud, Vaultwarden, Jellyfin, Tailscale**.
+- 🔐 Investigando mensajería y almacenamiento privados: **SimpleX, Session, Proton Drive, Cryptomator**.
+- 🎓 Preparo material de **Office (Word, Publisher, PowerPoint)** para estudiantes de Adipaz.
+- ⚡ Fuera del código: anime (Chainsaw Man), Forza Horizon, contenido y memes.
 
-### `~/stats --live`
+<br>
 
-<img src="https://github-readme-stats.vercel.app/api?username=luispedroce17&show_icons=true&count_private=true&theme=chartreuse-dark&hide_border=true&bg_color=0d1117&title_color=00F5D4&icon_color=00F5D4&text_color=c9d1d9&cache_seconds=86400" width="100%" alt="Estadisticas de GitHub"/>
-
-</td>
-</tr>
-</table>
-
-<br/>
+## 🧰 Stack técnico
 
 <div align="center">
 
-### 🛠️ Stack &amp; Entorno
-
-<img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" />
-<img src="https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white" />
-<img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" />
-<img src="https://img.shields.io/badge/Kali%20Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white" />
-<img src="https://img.shields.io/badge/Garuda%20Linux-8839EF?style=for-the-badge&logo=garudalinux&logoColor=white" />
-<br/>
-<img src="https://img.shields.io/badge/Photoshop-31A8FF?style=for-the-badge&logo=adobephotoshop&logoColor=white" />
-<img src="https://img.shields.io/badge/Illustrator-FF9A00?style=for-the-badge&logo=adobeillustrator&logoColor=white" />
-<img src="https://img.shields.io/badge/Redes%20%26%20Networking-14B8A6?style=for-the-badge&logo=cisco&logoColor=white" />
+![Python](https://img.shields.io/badge/Python-1a0033?style=for-the-badge&logo=python&logoColor=A970FF)
+![Bash](https://img.shields.io/badge/Bash-1a0033?style=for-the-badge&logo=gnubash&logoColor=A970FF)
+![Linux](https://img.shields.io/badge/Linux-1a0033?style=for-the-badge&logo=linux&logoColor=A970FF)
+![Kali](https://img.shields.io/badge/Kali_Linux-1a0033?style=for-the-badge&logo=kalilinux&logoColor=A970FF)
+![Git](https://img.shields.io/badge/Git-1a0033?style=for-the-badge&logo=git&logoColor=A970FF)
+![HTML5](https://img.shields.io/badge/HTML5-1a0033?style=for-the-badge&logo=html5&logoColor=A970FF)
+![CSS3](https://img.shields.io/badge/CSS3-1a0033?style=for-the-badge&logo=css3&logoColor=A970FF)
+![Windows Terminal](https://img.shields.io/badge/Windows-1a0033?style=for-the-badge&logo=windowsterminal&logoColor=A970FF)
+![Termux](https://img.shields.io/badge/Termux-1a0033?style=for-the-badge&logo=gnubash&logoColor=A970FF)
 
 </div>
 
-<br/>
+<br>
+
+## 📊 Estadísticas
 
 <div align="center">
 
-### 📊 Actividad
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=luispedroce17&show_icons=true&hide_title=true&hide_border=true&bg_color=0d0221&title_color=A970FF&icon_color=A970FF&text_color=e6ccff&ring_color=8a2be2" />
+<img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=luispedroce17&hide_border=true&background=0D0221&ring=8A2BE2&fire=A970FF&currStreakLabel=A970FF&sideLabels=e6ccff&currStreakNum=e6ccff&sideNums=e6ccff&dates=6a4a8f" />
 
-<img src="https://github-readme-streak-stats.demolab.com/?user=luispedroce17&theme=dark&hide_border=true&background=0D1117&ring=00F5D4&fire=00F5D4&currStreakLabel=00F5D4" alt="Racha de contribuciones"/>
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=luispedroce17&layout=compact&theme=chartreuse-dark&hide_border=true&bg_color=0d1117&title_color=00F5D4&text_color=c9d1d9&cache_seconds=86400" alt="Top lenguajes" width="48%"/>
-
-<br/>
-
-<img src="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake-dark.svg" alt="Snake de contribuciones" width="90%"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=luispedroce17&layout=compact&hide_border=true&bg_color=0d0221&title_color=A970FF&text_color=e6ccff&langs_count=8" />
 
 </div>
 
-<br/>
+<br>
+
+## 📈 Actividad
 
 <div align="center">
 
-### 🌐 Conecta conmigo
-
-<a href="https://www.instagram.com/pozole_upk" target="_blank"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" /></a>
-<a href="https://x.com/Luis_Pedro0" target="_blank"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" /></a>
-<a href="https://t.me/LuisPedro16" target="_blank"><img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" /></a>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=luispedroce17&bg_color=0d0221&color=A970FF&line=8A2BE2&point=e6ccff&hide_border=true&area=true" width="100%"/>
 
 </div>
 
-<br/>
+<br>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f1147,100:0d1117&height=120&section=footer" />
+<div align="center">
+
+![Profile Views](https://komarev.com/ghpvc/?username=luispedroce17&color=8a2be2&style=for-the-badge&label=Visitas+al+perfil)
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:8a2be2,50:4b0082,100:1a0033&height=100&section=footer" width="100%"/>
+
+</div>
+
 
