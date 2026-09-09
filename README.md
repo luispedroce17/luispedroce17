@@ -33,6 +33,8 @@
 ![Linux](https://img.shields.io/badge/Linux-000000?style=for-the-badge&logo=linux&logoColor=e8e8e8)
 ![Kali](https://img.shields.io/badge/Kali_Linux-000000?style=for-the-badge&logo=kalilinux&logoColor=e8e8e8)
 ![Git](https://img.shields.io/badge/Git-000000?style=for-the-badge&logo=git&logoColor=e8e8e8)
+![TryHackMe](https://img.shields.io/badge/TryHackMe-000000?style=for-the-badge&logo=tryhackme&logoColor=e8e8e8)
+![HackTheBox](https://img.shields.io/badge/Hack_The_Box-000000?style=for-the-badge&logo=hackthebox&logoColor=e8e8e8)
 ![HTML5](https://img.shields.io/badge/HTML5-000000?style=for-the-badge&logo=html5&logoColor=e8e8e8)
 ![CSS3](https://img.shields.io/badge/CSS3-000000?style=for-the-badge&logo=css3&logoColor=e8e8e8)
 ![Windows Terminal](https://img.shields.io/badge/Windows-000000?style=for-the-badge&logo=windowsterminal&logoColor=e8e8e8)
@@ -46,8 +48,16 @@
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=luispedroce17&show_icons=true&hide_title=true&hide_border=true&bg_color=0d0d0d&title_color=ffffff&icon_color=cccccc&text_color=b0b0b0&ring_color=ffffff" />
-<img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=luispedroce17&hide_border=true&background=0D0D0D&ring=FFFFFF&fire=CCCCCC&currStreakLabel=FFFFFF&sideLabels=b0b0b0&currStreakNum=e8e8e8&sideNums=e8e8e8&dates=6a6a6a" />
+<table border="0">
+  <tr>
+    <td align="center">
+      <img height="165" src="https://github-readme-stats.vercel.app/api?username=luispedroce17&show_icons=true&hide_title=true&hide_border=true&bg_color=0d0d0d&title_color=ffffff&icon_color=cccccc&text_color=b0b0b0&ring_color=ffffff" />
+    </td>
+    <td align="center">
+      <img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=luispedroce17&hide_border=true&background=0D0D0D&ring=FFFFFF&fire=CCCCCC&currStreakLabel=FFFFFF&sideLabels=b0b0b0&currStreakNum=e8e8e8&sideNums=e8e8e8&dates=6a6a6a" />
+    </td>
+  </tr>
+</table>
 
 </div>
 
