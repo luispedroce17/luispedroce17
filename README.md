@@ -20,9 +20,7 @@
 
 ```yaml
 alias:      "影狼 (Kageookami) · Cyanide Dxrk · pozole_upk"
-ubicacion:  "Guatemala"
 enfoque:    ["Ciberseguridad", "Privacidad digital", "Linux", "Desarrollo"]
-actual:     "Creando material didáctico en Academia de Computación Adipaz"
 ```
 
 - 🛡️ Interesado en **ciberseguridad ofensiva/defensiva**, hardening de sistemas y herramientas de privacidad.
@@ -58,8 +56,6 @@ actual:     "Creando material didáctico en Academia de Computación Adipaz"
 
 <img height="165" src="https://github-readme-stats.vercel.app/api?username=luispedroce17&show_icons=true&hide_title=true&hide_border=true&bg_color=0d0221&title_color=A970FF&icon_color=A970FF&text_color=e6ccff&ring_color=8a2be2" />
 <img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=luispedroce17&hide_border=true&background=0D0221&ring=8A2BE2&fire=A970FF&currStreakLabel=A970FF&sideLabels=e6ccff&currStreakNum=e6ccff&sideNums=e6ccff&dates=6a4a8f" />
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=luispedroce17&layout=compact&hide_border=true&bg_color=0d0221&title_color=A970FF&text_color=e6ccff&langs_count=8" />
 
 </div>
 
